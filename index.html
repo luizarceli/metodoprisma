@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Diagnóstico Estratégico de Captação para Psicólogas · Método PRISMA</title>
+<meta content="Descubra em uma reunião o que está impedindo sua agenda de crescer. Diagnóstico individual baseado no Método PRISMA, para psicólogas que querem previsibilidade na captação de pacientes." name="description"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#12121A',
+          inksoft: '#5B5F6C',
+          bgc: '#FAFAFA',
+          surface: '#FFFFFF',
+          line: '#E7E7EC',
+          accent: '#3F35C6',
+          accentdeep: '#2A2290',
+          accentsoft: '#EEECFB',
+          pulse: '#0FA98F',
+          pulsesoft: '#E4F6F2',
+        },
+        fontFamily: {
+          display: ['"Space Grotesk"', 'sans-serif'],
+          body: ['"Inter"', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'monospace'],
+        },
+      }
+    }
+  }
+</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root { color-scheme: light; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background:#FAFAFA; color:#12121A; }
+  h1,h2,h3,.font-display { font-family: 'Space Grotesk', sans-serif; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+
+  /* Hairline grid backdrop */
+  .grid-veil {
+    background-image:
+      linear-gradient(to right, rgba(18,18,26,0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(18,18,26,0.035) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  .hero-glow {
+    background:
+      radial-gradient(60% 55% at 78% 8%, rgba(63,53,198,0.14), transparent 60%),
+      radial-gradient(45% 40% at 8% 0%, rgba(15,169,143,0.10), transparent 60%);
+  }
+
+  /* Radar sweep */
+  .sweep-wrap { transform-origin: 300px 300px; animation: spin 7s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sweep-wrap { animation: none; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  ::selection { background: #3F35C6; color: #fff; }
+
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid #3F35C6;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+</style>
+</head>
+<body class="bg-bgc text-ink antialiased">
+<!-- NAV -->
+<header class="fixed top-0 inset-x-0 z-50 border-b border-line/70 bg-bgc/75 backdrop-blur-md">
+<div class="max-w-6xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between">
+<a class="flex items-center gap-2 font-display font-semibold text-[15px] tracking-tight" href="#topo">
+<span class="w-6 h-6 rounded-md bg-accent flex items-center justify-center text-white text-[11px] font-bold mono">P</span>
+      Método PRISMA
+    </a>
+<nav class="hidden md:flex items-center gap-8 text-[14px] text-inksoft">
+<a class="hover:text-ink transition-colors" href="#pilares">Os 6 pilares</a>
+<a class="hover:text-ink transition-colors" href="#processo">Como funciona</a>
+<a class="hover:text-ink transition-colors" href="#autor">Quem conduz</a>
+<a class="hover:text-ink transition-colors" href="#investimento">Investimento</a>
+</nav>
+<a class="text-[13.5px] font-semibold bg-ink text-white px-4 py-2 rounded-full hover:bg-accent transition-colors" href="https://wa.me/5548991058120?text=Ol%C3%A1!%20Quero%20agendar%20meu%20Diagn%C3%B3stico%20Estrat%C3%A9gico%20de%20Capta%C3%A7%C3%A3o." rel="noopener" target="_blank">
+      Agendar diagnóstico
+    </a>
+</div>
+</header>
+<!-- HERO -->
+<section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 grid-veil hero-glow overflow-hidden" id="topo">
+<div class="max-w-6xl mx-auto px-6 lg:px-8 grid lg:grid-cols-[1.05fr_0.95fr] gap-16 items-center">
+<div class="reveal">
+<span class="inline-flex items-center gap-2 text-[12.5px] font-semibold tracking-wide uppercase text-accentdeep bg-accentsoft border border-accent/10 px-3 py-1.5 rounded-full">
+        Diagnóstico Estratégico de Captação
+      </span>
+<h1 class="mt-6 font-display text-[2.5rem] leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.4rem] font-semibold">
+        Descubra o que está
+        <span class="text-accent">impedindo sua agenda</span>
+        de crescer.
+      </h1>
+<p class="mt-6 text-[17px] leading-relaxed text-inksoft max-w-xl">
+        Você pode ser uma excelente profissional, com anos de experiência e pacientes bem atendidos,
+        e ainda assim depender de indicações, de sorte, ou de um post que "viralize" para preencher sua agenda.
+        Na maioria dos casos, o problema não é competência. É estratégia.
+      </p>
+<div class="mt-9 flex flex-col sm:flex-row sm:items-center gap-4">
+<a class="inline-flex justify-center items-center gap-2 bg-accent text-white text-[15px] font-semibold px-6 py-3.5 rounded-full hover:bg-accentdeep transition-colors shadow-[0_8px_24px_-8px_rgba(63,53,198,0.55)]" href="https://wa.me/5548991058120?text=Ol%C3%A1!%20Quero%20agendar%20meu%20Diagn%C3%B3stico%20Estrat%C3%A9gico%20de%20Capta%C3%A7%C3%A3o." rel="noopener" target="_blank">
+          Quero agendar meu diagnóstico
+          <span aria-hidden="true">→</span>
+</a>
+<div class="text-[13.5px] text-inksoft mono">
+          1h de reunião · Score PRISMA · Relatório completo
+        </div>
+</div>
+</div>
+<!-- Signature: radar diagnostic panel -->
+<div class="reveal relative mx-auto w-full max-w-[420px]">
+<div class="absolute -inset-6 bg-gradient-to-br from-accent/10 via-transparent to-pulse/10 rounded-[2rem] blur-2xl"></div>
+<div class="relative bg-surface border border-line rounded-[1.75rem] p-6 shadow-[0_30px_60px_-25px_rgba(18,18,26,0.25)]">
+<div class="flex items-center justify-between mb-2 px-1">
+<span class="text-[12px] mono text-inksoft">score_prisma.scan</span>
+<span class="flex items-center gap-1.5 text-[12px] mono text-pulse">
+<span class="w-1.5 h-1.5 rounded-full bg-pulse animate-pulse"></span> live
+          </span>
+</div>
+<svg aria-label="Radar com os seis pilares do Método PRISMA, mostrando pilares fortes e gargalos" class="w-full h-auto" role="img" viewbox="0 0 600 600">
+<!-- grid rings -->
+<g fill="none" stroke="#E7E7EC" stroke-width="1.5">
+<polygon opacity="0.55" points="300,135 442.9,217.5 442.9,382.5 300,465 157.1,382.5 157.1,217.5"></polygon>
+<polygon opacity="0.7" points="300,190 409.6,245 409.6,355 300,410 190.4,355 190.4,245"></polygon>
+<polygon opacity="0.85" points="300,245 376.3,272.5 376.3,327.5 300,355 223.7,327.5 223.7,272.5"></polygon>
+</g>
+<g stroke="#D8D8E2" stroke-width="1.5">
+<line x1="300" x2="300" y1="300" y2="80"></line>
+<line x1="300" x2="490.5" y1="300" y2="190"></line>
+<line x1="300" x2="490.5" y1="300" y2="410"></line>
+<line x1="300" x2="300" y1="300" y2="520"></line>
+<line x1="300" x2="109.5" y1="300" y2="410"></line>
+<line x1="300" x2="109.5" y1="300" y2="190"></line>
+</g>
+<!-- rotating sweep -->
+<g class="sweep-wrap">
+<defs>
+<lineargradient id="sweepGrad" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0%" stop-color="#3F35C6" stop-opacity="0"></stop>
+<stop offset="100%" stop-color="#3F35C6" stop-opacity="0.22"></stop>
+</lineargradient>
+</defs>
+<path d="M300,300 L300,80 A220,220 0 0,1 490.5,190 Z" fill="url(#sweepGrad)"></path>
+</g>
+<!-- data polygon: perfil de gargalos -->
+<polygon fill="rgba(63,53,198,0.14)" points="300,113 385.7,250.5 366.7,338.5 300,498 242.8,333 195.2,239.5" stroke="#3F35C6" stroke-linejoin="round" stroke-width="2.5"></polygon>
+<!-- markers -->
+<g fill="#3F35C6">
+<circle cx="300" cy="113" r="5"></circle>
+<circle cx="385.7" cy="250.5" r="5"></circle>
+<circle cx="366.7" cy="338.5" fill="#0FA98F" r="5"></circle>
+<circle cx="300" cy="498" r="5"></circle>
+<circle cx="242.8" cy="333" fill="#0FA98F" r="5"></circle>
+<circle cx="195.2" cy="239.5" r="5"></circle>
+</g>
+<!-- axis labels -->
+<g class="mono" fill="#12121A" font-size="20" font-weight="600" text-anchor="middle">
+<text x="300" y="62">P</text>
+<text x="518" y="185">R</text>
+<text x="518" y="425">I</text>
+<text x="300" y="548">S</text>
+<text x="82" y="425">M</text>
+<text x="82" y="185">A</text>
+</g>
+</svg>
+<div class="mt-1 grid grid-cols-3 gap-x-2 gap-y-1.5 text-[11.5px] text-inksoft px-1">
+<span><b class="text-ink">P</b> Posicionamento</span>
+<span><b class="text-ink">R</b> Relacionamento</span>
+<span><b class="text-ink">I</b> Intel. Comercial</span>
+<span><b class="text-ink">S</b> Sist. de Aquisição</span>
+<span><b class="text-ink">M</b> Mensuração</span>
+<span><b class="text-ink">A</b> Aceleração</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PAIN POINTS -->
+<section class="py-20 lg:py-28 border-t border-line">
+<div class="max-w-6xl mx-auto px-6 lg:px-8">
+<div class="reveal max-w-2xl">
+<span class="text-[12.5px] font-semibold tracking-wide uppercase text-pulse">Sintomas comuns</span>
+<h2 class="mt-3 font-display text-[1.9rem] sm:text-[2.3rem] font-semibold tracking-tight leading-tight">
+        Você se identifica com alguma dessas situações?
+      </h2>
+</div>
+<div class="mt-10 grid sm:grid-cols-2 gap-4">
+<!-- pain item template -->
+<div class="reveal flex gap-3 p-5 bg-surface border border-line rounded-2xl">
+<span class="mt-0.5 flex-none w-5 h-5 rounded-full border-2 border-accent"></span>
+<p class="text-[15px] leading-relaxed">Você depende quase exclusivamente de <b>indicações</b>.</p>
+</div>
+<div class="reveal flex gap-3 p-5 bg-surface border border-line rounded-2xl">
+<span class="mt-0.5 flex-none w-5 h-5 rounded-full border-2 border-accent"></span>
+<p class="text-[15px] leading-relaxed">Publica conteúdo, mas quase ninguém <b>agenda uma consulta</b>.</p>
+</div>
+<div class="reveal flex gap-3 p-5 bg-surface border border-line rounded-2xl">
+<span class="mt-0.5 flex-none w-5 h-5 rounded-full border-2 border-accent"></span>
+<p class="text-[15px] leading-relaxed">Recebe poucas mensagens de <b>potenciais pacientes</b>.</p>
+</div>
+<div class="reveal flex gap-3 p-5 bg-surface border border-line rounded-2xl">
+<span class="mt-0.5 flex-none w-5 h-5 rounded-full border-2 border-accent"></span>
+<p class="text-[15px] leading-relaxed">Não sabe se o problema é o <b>Instagram</b>, o posicionamento ou a estratégia.</p>
+</div>
+<div class="reveal flex gap-3 p-5 bg-surface border border-line rounded-2xl">
+<span class="mt-0.5 flex-none w-5 h-5 rounded-full border-2 border-accent"></span>
+<p class="text-[15px] leading-relaxed">Já pensou em investir em <b>anúncios</b>, mas tem medo de desperdiçar dinheiro.</p>
+</div>
+<div class="reveal flex gap-3 p-5 bg-surface border border-line rounded-2xl">
+<span class="mt-0.5 flex-none w-5 h-5 rounded-full border-2 border-accent"></span>
+<p class="text-[15px] leading-relaxed">Sua agenda <b>oscila</b> todos os meses. Sente que trabalha muito e cresce pouco.</p>
+</div>
+</div>
+<p class="reveal mt-8 text-[15px] text-inksoft max-w-2xl">
+      Se respondeu "sim" para algumas dessas perguntas, provavelmente existe um gargalo na sua estratégia
+      de aquisição, e ele pode estar custando dezenas de pacientes ao longo do ano.
+    </p>
+</div>
+</section>
+<!-- NARRATIVE / DIAGNOSIS FRAMING -->
+<section class="py-20 lg:py-28 bg-ink text-white overflow-hidden relative">
+<div class="absolute inset-0 grid-veil opacity-[0.06]"></div>
+<div class="relative max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
+<h2 class="font-display text-[1.8rem] sm:text-[2.2rem] font-semibold leading-snug tracking-tight">
+      O problema não é falta de pacientes.<br class="hidden sm:block"/>
+      Na maioria das vezes, também não é falta de conteúdo.
+    </h2>
+<p class="mt-6 text-white/70 text-[16px] leading-relaxed max-w-2xl mx-auto">
+      Existe um ponto da sua jornada de aquisição que está quebrado. Pode ser o posicionamento,
+      a comunicação, a oferta, o processo de atendimento ou a conversão. Enquanto esse gargalo
+      existir, qualquer esforço para captar pacientes será mais caro, mais lento e menos eficiente.
+    </p>
+<p class="mt-5 font-display text-[19px] text-pulse">
+      Antes de fazer mais, descubra o que está impedindo o que você já faz de funcionar.
+    </p>
+</div>
+</section>
+<!-- MÉTODO PRISMA -->
+<section class="py-20 lg:py-28 border-t border-line" id="pilares">
+<div class="max-w-6xl mx-auto px-6 lg:px-8">
+<div class="reveal max-w-2xl">
+<span class="text-[12.5px] font-semibold tracking-wide uppercase text-accent">O framework</span>
+<h2 class="mt-3 font-display text-[1.9rem] sm:text-[2.3rem] font-semibold tracking-tight leading-tight">
+        Conheça o Método PRISMA
+      </h2>
+<p class="mt-4 text-[15.5px] text-inksoft leading-relaxed">
+        Toda a análise é baseada em um framework próprio que avalia os seis pilares
+        responsáveis pelo crescimento de uma clínica.
+      </p>
+</div>
+<div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+<div class="reveal p-6 bg-surface border border-line rounded-2xl hover:border-accent/40 hover:shadow-[0_20px_40px_-28px_rgba(63,53,198,0.5)] transition-all">
+<span class="font-mono mono text-3xl font-semibold text-accent">P</span>
+<h3 class="mt-3 font-display font-semibold text-[17px]">Posicionamento</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          Como você é percebida pelo mercado: seu nicho, sua comunicação, sua autoridade e sua diferenciação.
+        </p>
+</div>
+<div class="reveal p-6 bg-surface border border-line rounded-2xl hover:border-accent/40 hover:shadow-[0_20px_40px_-28px_rgba(63,53,198,0.5)] transition-all">
+<span class="font-mono mono text-3xl font-semibold text-accent">R</span>
+<h3 class="mt-3 font-display font-semibold text-[17px]">Relacionamento</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          Como você constrói confiança antes da primeira consulta: conteúdo, prova social, presença digital e conexão com o público.
+        </p>
+</div>
+<div class="reveal p-6 bg-surface border border-line rounded-2xl hover:border-accent/40 hover:shadow-[0_20px_40px_-28px_rgba(63,53,198,0.5)] transition-all">
+<span class="font-mono mono text-3xl font-semibold text-accent">I</span>
+<h3 class="mt-3 font-display font-semibold text-[17px]">Inteligência Comercial</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          O que acontece quando alguém demonstra interesse: atendimento, WhatsApp, tempo de resposta e condução da conversa.
+        </p>
+</div>
+<div class="reveal p-6 bg-surface border border-line rounded-2xl hover:border-accent/40 hover:shadow-[0_20px_40px_-28px_rgba(63,53,198,0.5)] transition-all">
+<span class="font-mono mono text-3xl font-semibold text-accent">S</span>
+<h3 class="mt-3 font-display font-semibold text-[17px]">Sistema de Aquisição</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          Como novos pacientes chegam até você: Instagram, Google, indicações, anúncios, site e outros canais.
+        </p>
+</div>
+<div class="reveal p-6 bg-surface border border-line rounded-2xl hover:border-accent/40 hover:shadow-[0_20px_40px_-28px_rgba(63,53,198,0.5)] transition-all">
+<span class="font-mono mono text-3xl font-semibold text-accent">M</span>
+<h3 class="mt-3 font-display font-semibold text-[17px]">Mensuração</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          Você sabe o que realmente funciona? Analisamos indicadores, origem dos pacientes e oportunidades de otimização.
+        </p>
+</div>
+<div class="reveal p-6 bg-surface border border-line rounded-2xl hover:border-accent/40 hover:shadow-[0_20px_40px_-28px_rgba(63,53,198,0.5)] transition-all">
+<span class="font-mono mono text-3xl font-semibold text-accent">A</span>
+<h3 class="mt-3 font-display font-semibold text-[17px]">Aceleração</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          Depois que a estratégia funciona, mostramos onde existem oportunidades para crescer de forma consistente e previsível.
+        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- PROCESSO -->
+<section class="py-20 lg:py-28 bg-accentsoft/40 border-t border-line" id="processo">
+<div class="max-w-6xl mx-auto px-6 lg:px-8">
+<div class="reveal max-w-2xl">
+<span class="text-[12.5px] font-semibold tracking-wide uppercase text-accent">O percurso</span>
+<h2 class="mt-3 font-display text-[1.9rem] sm:text-[2.3rem] font-semibold tracking-tight leading-tight">
+        Como funciona o diagnóstico
+      </h2>
+</div>
+<div class="mt-10 grid md:grid-cols-3 gap-6">
+<div class="reveal relative pt-8">
+<span class="mono text-[13px] text-accent">01</span>
+<h3 class="mt-2 font-display font-semibold text-[17px]">Agendamento</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          Você escolhe um horário disponível para nossa reunião online.
+        </p>
+</div>
+<div class="reveal relative pt-8 md:border-l md:border-line md:pl-6">
+<span class="mono text-[13px] text-accent">02</span>
+<h3 class="mt-2 font-display font-semibold text-[17px]">Diagnóstico ao vivo</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          Durante aproximadamente uma hora, analisamos sua estratégia, identificamos gargalos e discutimos oportunidades reais de crescimento.
+        </p>
+</div>
+<div class="reveal relative pt-8 md:border-l md:border-line md:pl-6">
+<span class="mono text-[13px] text-accent">03</span>
+<h3 class="mt-2 font-display font-semibold text-[17px]">Material pós-consultoria</h3>
+<p class="mt-2 text-[14.5px] text-inksoft leading-relaxed">
+          Você recebe a gravação completa, seu Score PRISMA, o relatório de gargalos e as prioridades de implementação.
+        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- O QUE SERÁ ANALISADO + O QUE VOCÊ LEVA -->
+<section class="py-20 lg:py-28 border-t border-line">
+<div class="max-w-6xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-14">
+<div class="reveal">
+<span class="text-[12.5px] font-semibold tracking-wide uppercase text-pulse">Escopo da análise</span>
+<h2 class="mt-3 font-display text-[1.6rem] font-semibold tracking-tight">O que será analisado</h2>
+<ul class="mt-6 space-y-3 text-[15px] text-inksoft">
+<li class="flex gap-3"><span class="mono text-pulse">·</span>Posicionamento profissional</li>
+<li class="flex gap-3"><span class="mono text-pulse">·</span>Instagram, bio e comunicação</li>
+<li class="flex gap-3"><span class="mono text-pulse">·</span>Conteúdo e jornada do paciente</li>
+<li class="flex gap-3"><span class="mono text-pulse">·</span>Processo comercial e atendimento no WhatsApp</li>
+<li class="flex gap-3"><span class="mono text-pulse">·</span>Estratégia de aquisição via Google e site (caso possua)</li>
+<li class="flex gap-3"><span class="mono text-pulse">·</span>Funil de conversão e oportunidades de crescimento</li>
+</ul>
+</div>
+<div class="reveal">
+<span class="text-[12.5px] font-semibold tracking-wide uppercase text-accent">Ao final</span>
+<h2 class="mt-3 font-display text-[1.6rem] font-semibold tracking-tight">O que você leva</h2>
+<p class="mt-4 text-[15px] text-inksoft leading-relaxed">
+        Mais do que uma consultoria, você recebe clareza. Você entenderá o que está impedindo sua
+        agenda de crescer, quais mudanças geram maior impacto, onde vale investir tempo e dinheiro,
+        o que pode ser feito imediatamente e o que deve ser priorizado nos próximos meses.
+      </p>
+<p class="mt-4 text-[15px] font-medium">
+        Mesmo que decida implementar tudo por conta própria, você terá um plano claro para seguir.
+      </p>
+</div>
+</div>
+</section>
+<!-- PARA QUEM -->
+<section class="py-20 lg:py-28 border-t border-line bg-surface">
+<div class="max-w-6xl mx-auto px-6 lg:px-8">
+<div class="reveal max-w-2xl">
+<span class="text-[12.5px] font-semibold tracking-wide uppercase text-accent">Público</span>
+<h2 class="mt-3 font-display text-[1.9rem] sm:text-[2.3rem] font-semibold tracking-tight leading-tight">
+        Para quem é este diagnóstico?
+      </h2>
+<p class="mt-4 text-[15px] text-inksoft">Psicólogas que:</p>
+</div>
+<div class="mt-8 grid sm:grid-cols-2 gap-4 max-w-3xl">
+<p class="reveal text-[15px] leading-relaxed border-l-2 border-accent pl-4">Desejam aumentar o número de pacientes particulares.</p>
+<p class="reveal text-[15px] leading-relaxed border-l-2 border-accent pl-4">Querem reduzir a dependência de indicações.</p>
+<p class="reveal text-[15px] leading-relaxed border-l-2 border-accent pl-4">Buscam uma estratégia estruturada de crescimento.</p>
+<p class="reveal text-[15px] leading-relaxed border-l-2 border-accent pl-4">Estão cansadas de testar soluções sem saber se atacam o problema certo.</p>
+<p class="reveal text-[15px] leading-relaxed border-l-2 border-accent pl-4 sm:col-span-2">Valorizam decisões baseadas em estratégia, e não em achismos.</p>
+</div>
+</div>
+</section>
+<!-- AUTOR -->
+<section class="py-20 lg:py-28 border-t border-line" id="autor">
+<div class="max-w-4xl mx-auto px-6 lg:px-8">
+<div class="reveal flex flex-col sm:flex-row gap-8 items-start">
+<div class="flex-none"><img alt="Luiz Arceli" class="w-24 h-24 rounded-2xl object-cover" src="Gemini_Generated_Image_ (3).png"/></div>
+<div>
+<span class="text-[12.5px] font-semibold tracking-wide uppercase text-pulse">Quem conduz o diagnóstico</span>
+<h2 class="mt-2 font-display text-[1.5rem] font-semibold">Luiz Arceli</h2>
+<p class="mt-4 text-[15px] text-inksoft leading-relaxed">
+          Ao longo da trajetória, atuei desenvolvendo estratégias de crescimento para empresas de tecnologia,
+          SaaS e negócios digitais, estruturando processos de aquisição, geração de demanda, funis de
+          conversão e crescimento previsível.
+        </p>
+<p class="mt-4 text-[15px] text-inksoft leading-relaxed">
+          Agora aplico essa mesma lógica para profissionais da saúde que desejam construir uma agenda
+          consistente, sem depender apenas da sorte, de indicações ou de publicações aleatórias nas redes sociais.
+        </p>
+<p class="mt-4 text-[15px] font-medium">
+          Meu objetivo não é vender fórmulas prontas. É ajudar você a entender exatamente onde estão
+          seus gargalos e quais decisões realmente podem acelerar o crescimento da sua clínica.
+        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- INVESTIMENTO -->
+<section class="py-20 lg:py-32 border-t border-line grid-veil hero-glow" id="investimento">
+<div class="max-w-3xl mx-auto px-6 lg:px-8">
+<div class="reveal bg-surface border border-line rounded-[2rem] p-8 sm:p-12 shadow-[0_40px_80px_-40px_rgba(18,18,26,0.3)]">
+<span class="text-[12.5px] font-semibold tracking-wide uppercase text-accent">Investimento</span>
+<h2 class="mt-3 font-display text-[1.9rem] sm:text-[2.2rem] font-semibold tracking-tight">
+        Diagnóstico Estratégico de Captação
+      </h2>
+<ul class="mt-7 space-y-3 text-[15px]">
+<li class="flex items-center gap-3"><span class="text-pulse mono">✓</span>Reunião individual de aproximadamente 1 hora</li>
+<li class="flex items-center gap-3"><span class="text-pulse mono">✓</span>Gravação completa da consultoria</li>
+<li class="flex items-center gap-3"><span class="text-pulse mono">✓</span>Seu Score PRISMA</li>
+<li class="flex items-center gap-3"><span class="text-pulse mono">✓</span>Relatório personalizado com os gargalos encontrados</li>
+<li class="flex items-center gap-3"><span class="text-pulse mono">✓</span>Plano inicial de ação</li>
+</ul>
+<div class="mt-9 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 pt-7 border-t border-line">
+<div>
+<span class="text-[13px] text-inksoft">Investimento único</span>
+<div class="font-display text-[2.4rem] font-semibold tracking-tight">R$ 397<span class="text-[1.1rem] text-inksoft">,00</span></div>
+</div>
+<a class="inline-flex justify-center items-center gap-2 bg-accent text-white text-[15px] font-semibold px-7 py-4 rounded-full hover:bg-accentdeep transition-colors shadow-[0_10px_28px_-10px_rgba(63,53,198,0.6)]" href="https://wa.me/5548991058120?text=Ol%C3%A1!%20Quero%20agendar%20meu%20Diagn%C3%B3stico%20Estrat%C3%A9gico%20de%20Capta%C3%A7%C3%A3o." rel="noopener" target="_blank">
+          Quero agendar meu diagnóstico agora
+          <span aria-hidden="true">→</span>
+</a>
+</div>
+</div>
+<p class="reveal text-center mt-8 text-[15.5px] text-inksoft max-w-xl mx-auto">
+      Sua agenda pode crescer. Mas antes disso, você precisa descobrir o que está impedindo esse crescimento.
+    </p>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="border-t border-line py-10">
+<div class="max-w-6xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] text-inksoft">
+<span class="flex items-center gap-2 font-display font-semibold text-ink">
+<span class="w-5 h-5 rounded-md bg-accent flex items-center justify-center text-white text-[10px] font-bold mono">P</span>
+      Método PRISMA
+    </span>
+<span>Diagnóstico Estratégico de Captação · Luiz Arceli</span>
+</div>
+</footer>
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
